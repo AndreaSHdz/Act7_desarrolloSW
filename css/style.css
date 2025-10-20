@@ -1,0 +1,45 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+.hero {
+  background-color: #e8f2ff;
+  min-height: 80vh;
+  padding: 80px 0;
+}
+
+.hero img {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.navbar .nav-link {
+  color: #333 !important;
+  margin-right: 15px;
+}
+
+.navbar .nav-link:hover {
+  color: #007bff !important;
+}
+
+.service-card:hover,
+.team-card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+.emergency-badge {
+  background-color: #007bff;
+  color: #fff;
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 50px;
+  position: relative;
+  top: -30px;
+  font-size: 0.9rem;
+}
+
+.emergency-badge span {
+  display: block;
+  font-weight: bold;
+}
